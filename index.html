@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Trio · GATE & IIT JAM 2027</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+<div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#9df4cd" stroke-width="3.4"><path d="M3 12 18 4l15 8-15 8zM3 19l15 8 15-8M3 26l15 8 15-8"/></svg>Study Trio</div>
+<div class="cap">YOUR PAPERS · 2027</div>
+<div id="people"></div>
+<div class="bottom"><strong id="counter"></strong><p id="dateLabel"></p><small id="storage">Progress saves in this browser.</small></div>
+</aside>
+<div id="workspace">
+<header><div><div class="cap" id="kicker"></div><h1 id="title"></h1></div><button onclick="exportCSV()">↓ Question CSV</button></header>
+<nav id="tabs"></nav>
+<main id="panel"></main>
+<footer>Independent PYQ analysis · 2017–2026 · <button class="link" onclick="show('Sources')">Sources and limitations</button></footer>
+</div>
+<script src="gate/data.js"></script><script src="catalog.js"></script><script src="questions.js"></script><script src="app.js"></script>
+</body></html>
